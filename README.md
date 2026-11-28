@@ -24,8 +24,8 @@ An MCP (Model Context Protocol) server that connects Claude to Canvas LMS, letti
 
 ```bash
 # Clone this repository
-git clone https://github.com/lucanardinocchi/canvas-mcp.git
-cd canvas-mcp
+git clone https://github.com/krrishapatel/canvas-mcp-remote.git
+cd canvas-mcp-remote
 
 # Install dependencies
 npm install
@@ -47,7 +47,7 @@ Add (or merge) this configuration:
   "mcpServers": {
     "canvas": {
       "command": "node",
-      "args": ["/FULL/PATH/TO/canvas-mcp/dist/index.js"],
+      "args": ["/FULL/PATH/TO/canvas-mcp-remote/dist/index.js"],
       "env": {
         "CANVAS_API_TOKEN": "YOUR_TOKEN_HERE",
         "CANVAS_BASE_URL": "https://your-school.instructure.com"
@@ -58,14 +58,14 @@ Add (or merge) this configuration:
 ```
 
 **Replace:**
-- `/FULL/PATH/TO/canvas-mcp` with the actual path where you cloned this repo
+- `/FULL/PATH/TO/canvas-mcp-remote` with the actual path where you cloned this repo
 - `YOUR_TOKEN_HERE` with your Canvas API token
 - `https://your-school.instructure.com` with your Canvas URL
 
 **Common Canvas URLs:**
 | University | Canvas URL |
 |------------|------------|
-| University of Sydney | `https://canvas.sydney.edu.au` |
+| University of Pennsylvania | `https://canvas.upenn.edu` |
 | Generic Instructure | `https://canvas.instructure.com` |
 | Your school | Check your browser when logged into Canvas |
 
@@ -177,7 +177,7 @@ npm run dev
 
 ### Project Structure
 ```
-canvas-mcp/
+canvas-mcp-remote/
 ├── src/
 │   ├── index.ts           # MCP server entry point
 │   ├── canvas-client.ts   # Canvas API wrapper
@@ -206,9 +206,9 @@ Contributions welcome! Feel free to:
 
 ---
 
-## License
+## Credits
 
-MIT - Use it however you want!
+Based on [lucanardinocchi/canvas-mcp](https://github.com/lucanardinocchi/canvas-mcp).
 
 ---
 
