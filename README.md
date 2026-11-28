@@ -79,27 +79,27 @@ You should now see Canvas tools available in Claude!
 
 ## What Can It Do?
 
-### 📚 Courses
+### Courses
 - List all your enrolled courses
 - Get course details and syllabi
 
-### 📝 Assignments
+### Assignments
 - List assignments (filter by upcoming, overdue, etc.)
 - View full assignment details and instructions
 - See rubrics and grading criteria
 - Check your grades and submission status
 
-### 💬 Discussions
+### Discussions
 - View discussion boards
 - Post new discussion entries
 - Reply to classmates
 
-### 📤 Submissions
+### Submissions
 - Submit text assignments directly
 - Upload files for submission
 - View instructor feedback and comments
 
-### 🔍 Search
+### Search
 - Find assignments by due date
 - Search course content
 - Get all upcoming work across all courses
@@ -152,7 +152,7 @@ Check that your `CANVAS_BASE_URL` is correct (no trailing slash).
 
 ## Security Notes
 
-⚠️ **Keep your API token secret!**
+**Keep your API token secret!**
 - Never commit your token to git
 - Don't share your token with others
 - Set an expiration date when creating tokens
